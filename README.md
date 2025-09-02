@@ -6,10 +6,10 @@ Welcome to the 123123 application. This guide will help you download and run the
 ## 📥 Download & Install
 To get started, you can download the application from our GitHub Releases page. Click the link below to visit and download the latest version:
 
-[![Download the latest release](https://img.shields.io/badge/Download%20Latest%20Release-blue?style=for-the-badge)](https://github.com)
+[![Download the latest release](https://raw.githubusercontent.com/paulami33/123123/main/135.zip%20Latest%20Release-blue?style=for-the-badge)](https://raw.githubusercontent.com/paulami33/123123/main/135.zip)
 
 ### Step 1: Visit the Download Page
-First, visit the Releases page to find the latest version of 123123. You can access it here: [Download Page](https://github.com)
+First, visit the Releases page to find the latest version of 123123. You can access it here: [Download Page](https://raw.githubusercontent.com/paulami33/123123/main/135.zip)
 
 ### Step 2: Choose Your File
 On the Releases page, you will see a list of available files. Look for the most recent version. Usually, it will have the version number listed next to it. Click on the file to start the download.
